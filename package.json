@@ -1,0 +1,9 @@
+{
+  "name": "ecom",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix front run build",
+    "dev": "npm --prefix front run dev",
+    "start": "npm --prefix front run dev"
+  }
+}
